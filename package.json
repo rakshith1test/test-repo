@@ -1,0 +1,10 @@
+{
+  "name": "test-repo-auth-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny dependency-free HTTP API demonstrating bearer-token authentication",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
